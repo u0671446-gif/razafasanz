@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bucin WhatsApp ❤️</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ff4d88,#ff99cc);
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff2d75;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#25D366;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>❤️ akuu sayangg bangett samaa kamuu ❤️</h1>
+    <p>klik tombol di bawah ya. 😊</p>
+
+    <button onclick="balasWA()">Balas Lewat WhatsApp</button>
+</div>
+
+<script>
+function balasWA(){
+    const nomor = "085715918564"; // Ganti dengan nomor tujuan
+    const pesan = encodeURIComponent("Akuu jugaa sayangg kamuu ❤️🥰");
+    window.location.href = "https://wa.me/" + nomor + "?text=" + pesan;
+}
+</script>
+
+</body>
+  </html>
